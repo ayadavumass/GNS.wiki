@@ -8,6 +8,8 @@ Prerequisites: `JRE1.8+`, `bash`, `mongodb` (optional).
 
 2. Switch to `1BillionGUIDsV2` branch.
 
+` cd GNS`
+
 `git checkout 1BillionGUIDsV2`
 
 3. Build GNS
