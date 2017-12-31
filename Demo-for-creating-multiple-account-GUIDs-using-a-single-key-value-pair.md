@@ -45,7 +45,7 @@ Measure the account creation capacity where all accounts share same keypair usin
 
 `ant -Dtest=SingleKeyPairAccountCreationCapacityTest runtest`
 
-In both capacity measurement tests, the measurement starts from 1 account GUID/s and the request load is increases till the capacity is reached.
+In both capacity measurement tests, the measurement starts from 1 account GUID/s and the request load increases till the capacity is reached.
 
 The tests are in files [BasicAccountCreationCapacityTest](https://github.com/ayadavumass/GNS/blob/1BillionGUIDsV2/test/edu/umass/cs/gnsclient/client/singletests/BasicAccountCreationCapacityTest.java) and [SingleKeyPairAccountCreationCapacityTest](https://github.com/ayadavumass/GNS/blob/1BillionGUIDsV2/test/edu/umass/cs/gnsclient/client/singletests/SingleKeyPairAccountCreationCapacityTest.java) respectively.
 
