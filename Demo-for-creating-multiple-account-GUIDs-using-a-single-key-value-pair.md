@@ -38,9 +38,11 @@ The changes to the GNS code are [here](https://github.com/MobilityFirst/GNS/comp
 # Measuring account creation capacity
 
 Measure the basic account creation capacity using the following command.
+
 `ant -Dtest=BasicAccountCreationCapacityTest runtest`
 
 Measure the account creation capacity where all accounts share same keypair using the following command.
+
 `ant -Dtest=SingleKeyPairAccountCreationCapacityTest runtest`
 
 In both capacity measurement tests, the measurement starts from 1 account GUID/s and the request load is increased till the capacity is reached.
