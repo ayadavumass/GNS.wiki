@@ -34,6 +34,9 @@ The above program does the following:
 
 The changes to the GNS code are [here](https://github.com/MobilityFirst/GNS/compare/master...ayadavumass:1BillionGUIDsV2)
 
+Stop the GNS
+
+`bin/gpServer.sh -DgigapaxosConfig=conf/gnsserver.1local.properties stop all`
 
 # Measuring account creation capacity
 
