@@ -47,4 +47,4 @@ In both capacity measurement tests, the measurement starts from 1 account GUID/s
 
 The tests are in files [BasicAccountCreationCapacityTest](https://github.com/ayadavumass/GNS/blob/1BillionGUIDsV2/test/edu/umass/cs/gnsclient/client/singletests/BasicAccountCreationCapacityTest.java) and [SingleKeyPairAccountCreationCapacityTest](https://github.com/ayadavumass/GNS/blob/1BillionGUIDsV2/test/edu/umass/cs/gnsclient/client/singletests/SingleKeyPairAccountCreationCapacityTest.java) respectively.
 
-The 
+conf/capacityTest.properties contains the config properties for the above capacity tests. `PROBE_INIT_LOAD=1` can  be changed in the file to start the capacity tests with a higher request load.
